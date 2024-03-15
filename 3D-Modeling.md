@@ -7,6 +7,6 @@
 ![Swordpicture3](https://github.com/Samuelbly/Portfolio/assets/90357953/2f8766b9-c61d-4967-a2e8-9b4e184597b1)
 
 Fish pictures:
-![Fishpicture1](Fishpicture1.png)
+![Fishpicture1](https://raw.githubusercontent.com/Samuelbly/Portfolio/main/Fishpicture1.png)
 ![Fishpicture2](Fishpicture2.png)
 ![Fishpicture3](Fishpicture3.png)
