@@ -1,6 +1,8 @@
  Twine Game:
   [Twine Game in class](https://samuelbly.github.io/IASC-1p04/final_build/IASC%201P04%20Game%20Prototype%20Tunnels%20of%20Light_FinalBuild10.html)
 
+If you want to read the full story down below I will be posting it on Royal Road, My profile is: https://www.royalroad.com/profile/465999/fictions  
+
  Side project story prologue:
 
  I’ve always loved heroes. Every single day I’ve dreamt about being just as strong and inspiring as the great men and women in the stories I’ve read, with their daring exploits and dashing heroics. There are boundless 
