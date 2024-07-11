@@ -1,8 +1,4 @@
- Twine Game:
-  [Twine Game "Tunnels of Light" ](https://samuelbly.github.io/IASC-1p04/final_build/IASC%201P04%20Game%20Prototype%20Tunnels%20of%20Light_FinalBuild10.html)
- 
-
- King of Knights story prologue:
+King of Knights story prologue:
 
  I’ve always loved heroes. Every single day I’ve dreamt about being just as strong and inspiring as the great men and women in the stories I’ve read, with their daring exploits and dashing heroics. There are boundless 
  legends of valiant heroes, but my favorite was called “The Sword of the Sun.” 
